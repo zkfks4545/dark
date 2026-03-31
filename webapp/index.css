@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#e5edf6;
+    font-family:'Gowun Dodum',sans-serif;
+}
+
+.wrapper{
+    width:900px;
+    margin:40px auto;
+    background:#ffffff;
+    border:3px solid #7aa7d9;
+    border-radius:10px;
+    padding:15px;
+}
+
+/* 상단 방문자 */
+.topbar{
+    background:#7aa7d9;
+    color:white;
+    padding:5px 10px;
+    font-size:12px;
+    margin-bottom:10px;
+    border-radius:5px;
+}
+
+/* 레이아웃 */
+.container{
+    display:flex;
+    gap:15px;
+}
+
+/* 왼쪽 */
+.left{
+    width:250px;
+    background:#f7fbff;
+    border:2px solid #c8d9f0;
+    border-radius:10px;
+    padding:15px;
+}
+
+/* 프로필 */
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:#ddd;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.username{
+    text-align:center;
+    font-weight:bold;
+    margin-bottom:5px;
+}
+
+.status{
+    text-align:center;
+    font-size:12px;
+    color:#666;
+    margin-bottom:10px;
+}
+
+/* 메뉴 */
+.menu{
+    margin-top:20px;
+}
+
+.menu div{
+    padding:8px;
+    border-bottom:1px dotted #aaa;
+    cursor:pointer;
+}
+
+.menu div:hover{
+    background:#eaf3ff;
+}
+
+/* 오른쪽 */
+.right{
+    flex:1;
+    background:#fdfefe;
+    border:2px solid #c8d9f0;
+    border-radius:10px;
+    padding:15px;
+}
+
+/* 탭 */
+.tabs{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.tab{
+    padding:6px 12px;
+    background:#eaf3ff;
+    border-radius:10px;
+    font-size:12px;
+    cursor:pointer;
+}
+
+.tab:hover{
+    background:#d5e7ff;
+}
+
+/* 글 작성 */
+.write-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.write-box input{
+    flex:1;
+    padding:8px;
+    border:1px solid #aaa;
+    border-radius:10px;
+}
+
+.write-box button{
+    padding:8px 15px;
+    background:#7aa7d9;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* 게시글 */
+.post{
+    border-top:1px solid #ccc;
+    padding:10px 0;
+}
+
+.post-user{
+    font-weight:bold;
+    font-size:13px;
+}
+
+.post-date{
+    font-size:11px;
+    color:#777;
+    margin-bottom:5px;
+}
+
+.post-text{
+    font-size:13px;
+    line-height:1.6;
+}
